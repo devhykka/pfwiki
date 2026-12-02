@@ -1,3 +1,8 @@
+---
+title: Discord Rules
+description: View all rules relevant to the Discord within this page.
+---
+
 # Discord Rules
 ## 1. Be Respectful
 Treat everyone with respect, regardless of their position, experience or background. Do not harass, bully, threaten, intimidate or make targeted negative comments towards other members. Avoid deliberately provoking others, starting unnecessary arguments or creating drama within the community.
