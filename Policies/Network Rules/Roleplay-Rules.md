@@ -1,3 +1,8 @@
+---
+title: Roleplay Rules
+description: View all rules relevant to Roleplaying on the network within this page.
+---
+
 # PFATC Roleplay Regulations
 
 These regulations apply to all members participating in the PFATC network. All members are expected to familiarise themselves with the rules relevant to their role and follow instructions issued by authorised controllers and PFATC staff.
