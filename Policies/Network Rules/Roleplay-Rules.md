@@ -26,7 +26,7 @@ All roleplay must take place within the designated **Public ATC** in-game server
 Approach controllers have authority over the airspace from the surface (SFC) up to and including FL100.
 
 - All aircraft operating within this airspace must establish contact with the relevant Approach controller, including aircraft that are only transiting through the airspace.
-- Aircraft operating above FL100 may continue to monitor UNICOM.
+- Aircraft operating above FL100 do not need to contact Approach facilities.
 - Aircraft must establish contact with Approach before descending below FL100.
 - Pilots must comply with instructions issued by the controller responsible for their airspace.
 
